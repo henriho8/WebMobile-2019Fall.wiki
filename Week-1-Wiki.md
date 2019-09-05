@@ -1,0 +1,3 @@
+Welcome to the WebMobile-2019Fall wiki!
+
+Then created a source and documentation directories. Took screenshot of the repository Created an HTML document named "index.html" and put into source folder Created a wiki page. Will be forking any existing repository, creating a branch for my repo and making a pull request, and creating an issue and describing it. Last step is syncing both local repositories with the source and documentation folders with the remote repository.
